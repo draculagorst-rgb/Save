@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T01:18:28.081Z",
+  "date": "2026-12-26T01:19:26.948Z",
   "version": 3,
   "users": [
     {
@@ -12,7 +12,7 @@
       "created_at": "2026-12-26 00:31:51",
       "last_login": "2026-12-26 00:32:48",
       "coins": 0,
-      "bonus_followers": 0,
+      "bonus_followers": 200,
       "avatar": "/avatar/7d28d173c0a54245.jpg",
       "bio": "Best Dev Haitian in the World",
       "whatsapp": null
