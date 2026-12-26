@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T03:47:33.572Z",
+  "date": "2026-12-26T03:58:55.165Z",
   "version": 3,
   "users": [
     {
@@ -56,6 +56,21 @@
       "banned": 0,
       "created_at": "2026-12-26 03:47:23",
       "last_login": "2026-12-26 03:47:23",
+      "coins": 0,
+      "bonus_followers": 0,
+      "avatar": null,
+      "bio": "",
+      "whatsapp": null
+    },
+    {
+      "id": 5,
+      "username": "steevenson",
+      "email": null,
+      "password": "$2a$10$rMYzuofysBiQvBpTrgr6mO/648j8zS2cxN3FWUY/42cjiy.QLQ/y2",
+      "role": "user",
+      "banned": 0,
+      "created_at": "2026-12-26 03:58:45",
+      "last_login": "2026-12-26 03:58:45",
       "coins": 0,
       "bonus_followers": 0,
       "avatar": null,
@@ -145,5 +160,10 @@
       "value": "+18 INFO"
     }
   ],
-  "post_views": []
+  "post_views": [
+    {
+      "post_id": 2,
+      "viewer": "u4"
+    }
+  ]
 }
