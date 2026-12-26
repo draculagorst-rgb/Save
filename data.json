@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T09:48:10.768Z",
+  "date": "2026-12-26T11:19:32.869Z",
   "version": 3,
   "users": [
     {
@@ -106,6 +106,21 @@
       "avatar": null,
       "bio": "",
       "whatsapp": null
+    },
+    {
+      "id": 8,
+      "username": "manolo G7",
+      "email": null,
+      "password": "$2a$10$8CpT17QETlYSz0slbc7MsO2j6d9IfRRYKkZkYD92OKXICpNoNms9S",
+      "role": "user",
+      "banned": 0,
+      "created_at": "2026-12-26 11:19:22",
+      "last_login": "2026-12-26 11:19:22",
+      "coins": 0,
+      "bonus_followers": 0,
+      "avatar": null,
+      "bio": "",
+      "whatsapp": null
     }
   ],
   "animes": [
@@ -159,6 +174,14 @@
       "count": 2,
       "first_at": "2026-12-26 08:37:59",
       "last_at": "2026-12-26 08:48:26"
+    },
+    {
+      "user_id": 7,
+      "episode_id": 1,
+      "anime_id": 2,
+      "count": 1,
+      "first_at": "2026-12-26 09:48:33",
+      "last_at": "2026-12-26 09:48:33"
     }
   ],
   "posts": [
