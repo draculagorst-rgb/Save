@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T00:32:01.777Z",
+  "date": "2026-12-26T00:32:51.241Z",
   "version": 3,
   "users": [
     {
@@ -10,7 +10,7 @@
       "role": "owner",
       "banned": 0,
       "created_at": "2026-12-26 00:31:51",
-      "last_login": null,
+      "last_login": "2026-12-26 00:32:48",
       "coins": 0,
       "bonus_followers": 0,
       "avatar": null,
