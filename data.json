@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T00:49:24.893Z",
+  "date": "2026-12-26T01:18:01.704Z",
   "version": 3,
   "users": [
     {
@@ -45,8 +45,28 @@
   "anime_media": [],
   "comments": [],
   "ratings": [],
-  "views": [],
-  "posts": [],
+  "views": [
+    {
+      "user_id": 1,
+      "episode_id": 1,
+      "anime_id": 2,
+      "count": 1,
+      "first_at": "2026-12-26 00:49:39",
+      "last_at": "2026-12-26 00:49:39"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "text": "Welcome",
+      "media": "1/10ecead79d298bf1.jpg",
+      "media_type": "image",
+      "bonus_likes": 0,
+      "bonus_views": 0,
+      "created_at": "2026-12-26 01:17:51"
+    }
+  ],
   "post_likes": [],
   "post_comments": [],
   "follows": [],
