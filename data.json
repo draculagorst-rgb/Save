@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T01:21:18.122Z",
+  "date": "2026-12-26T01:21:59.774Z",
   "version": 3,
   "users": [
     {
@@ -55,7 +55,18 @@
       "last_at": "2026-12-26 00:49:39"
     }
   ],
-  "posts": [],
+  "posts": [
+    {
+      "id": 2,
+      "user_id": 1,
+      "text": "Welcome all",
+      "media": "1/e219d71ffd4a6d1f.jpg",
+      "media_type": "image",
+      "bonus_likes": 0,
+      "bonus_views": 0,
+      "created_at": "2026-12-26 01:21:49"
+    }
+  ],
   "post_likes": [],
   "post_comments": [],
   "follows": [],
