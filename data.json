@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T00:34:18.197Z",
+  "date": "2026-12-26T00:35:15.867Z",
   "version": 3,
   "users": [
     {
@@ -28,6 +28,27 @@
   "post_likes": [],
   "post_comments": [],
   "follows": [],
-  "settings": [],
+  "settings": [
+    {
+      "key": "space_anime",
+      "value": "Vidéos"
+    },
+    {
+      "key": "space_community",
+      "value": "Communauté"
+    },
+    {
+      "key": "whatsapp_channel",
+      "value": ""
+    },
+    {
+      "key": "boost_admins",
+      "value": "0"
+    },
+    {
+      "key": "site_name",
+      "value": "+18 INFO"
+    }
+  ],
   "post_views": []
 }
