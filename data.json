@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T00:48:30.884Z",
+  "date": "2026-12-26T00:49:22.567Z",
   "version": 3,
   "users": [
     {
@@ -30,7 +30,18 @@
       "created_at": "2026-12-26 00:48:20"
     }
   ],
-  "episodes": [],
+  "episodes": [
+    {
+      "id": 1,
+      "anime_id": 2,
+      "number": 1,
+      "title": "Twerk😍",
+      "video": "",
+      "download_url": null,
+      "file": "5994ecffa043995e.mp4",
+      "created_at": "2026-12-26 00:49:12"
+    }
+  ],
   "anime_media": [],
   "comments": [],
   "ratings": [],
