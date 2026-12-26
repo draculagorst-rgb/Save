@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T11:19:32.869Z",
+  "date": "2026-12-26T11:21:23.767Z",
   "version": 3,
   "users": [
     {
@@ -121,6 +121,21 @@
       "avatar": null,
       "bio": "",
       "whatsapp": null
+    },
+    {
+      "id": 9,
+      "username": "Silent g7",
+      "email": null,
+      "password": "$2a$10$QYSKSD6lJTJTxa4LLX6ccuOMs6t9i/.y/7E/QhpbGND3zlyxdPNRG",
+      "role": "user",
+      "banned": 0,
+      "created_at": "2026-12-26 11:21:04",
+      "last_login": "2026-12-26 11:21:04",
+      "coins": 0,
+      "bonus_followers": 0,
+      "avatar": null,
+      "bio": "",
+      "whatsapp": null
     }
   ],
   "animes": [
@@ -196,7 +211,12 @@
       "created_at": "2026-12-26 01:21:49"
     }
   ],
-  "post_likes": [],
+  "post_likes": [
+    {
+      "post_id": 2,
+      "user_id": 9
+    }
+  ],
   "post_comments": [],
   "follows": [],
   "settings": [
@@ -233,6 +253,10 @@
     {
       "post_id": 2,
       "viewer": "u6"
+    },
+    {
+      "post_id": 2,
+      "viewer": "u9"
     }
   ]
 }
