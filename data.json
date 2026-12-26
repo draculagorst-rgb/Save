@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T12:31:51.244Z",
+  "date": "2026-12-26T13:38:29.567Z",
   "version": 3,
   "users": [
     {
@@ -164,7 +164,13 @@
   ],
   "anime_media": [],
   "comments": [],
-  "ratings": [],
+  "ratings": [
+    {
+      "anime_id": 2,
+      "user_id": 6,
+      "score": 1
+    }
+  ],
   "views": [
     {
       "user_id": 1,
