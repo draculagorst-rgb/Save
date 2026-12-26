@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T01:22:24.326Z",
+  "date": "2026-12-26T01:22:50.604Z",
   "version": 3,
   "users": [
     {
@@ -67,12 +67,7 @@
       "created_at": "2026-12-26 01:21:49"
     }
   ],
-  "post_likes": [
-    {
-      "post_id": 2,
-      "user_id": 1
-    }
-  ],
+  "post_likes": [],
   "post_comments": [],
   "follows": [],
   "settings": [
