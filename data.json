@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T02:57:22.198Z",
+  "date": "2026-12-26T02:58:35.996Z",
   "version": 3,
   "users": [
     {
@@ -62,8 +62,8 @@
       "text": "Welcome all",
       "media": "1/e219d71ffd4a6d1f.jpg",
       "media_type": "image",
-      "bonus_likes": 5,
-      "bonus_views": 20,
+      "bonus_likes": 505,
+      "bonus_views": 1920,
       "created_at": "2026-12-26 01:21:49"
     }
   ],
