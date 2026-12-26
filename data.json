@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T00:47:11.255Z",
+  "date": "2026-12-26T00:48:30.884Z",
   "version": 3,
   "users": [
     {
@@ -18,7 +18,18 @@
       "whatsapp": null
     }
   ],
-  "animes": [],
+  "animes": [
+    {
+      "id": 2,
+      "title": "🤤Haitian",
+      "synopsis": "Oh sit☺️",
+      "genres": "",
+      "year": 2026,
+      "status": "Terminé",
+      "cover": "/media/fe3cf6503d591f7d.jpg",
+      "created_at": "2026-12-26 00:48:20"
+    }
+  ],
   "episodes": [],
   "anime_media": [],
   "comments": [],
