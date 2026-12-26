@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T02:58:35.996Z",
+  "date": "2026-12-26T02:59:46.569Z",
   "version": 3,
   "users": [
     {
@@ -15,6 +15,21 @@
       "bonus_followers": 2200,
       "avatar": "/avatar/7d28d173c0a54245.jpg",
       "bio": "Best Dev Haitian in the World",
+      "whatsapp": null
+    },
+    {
+      "id": 2,
+      "username": "DrestX",
+      "email": null,
+      "password": "$2a$10$GqBg5IXAXRe8tlZVTCfSIO7YWUd4vJvWzoSrRtJgGI5DAiejiLxDa",
+      "role": "user",
+      "banned": 0,
+      "created_at": "2026-12-26 02:59:36",
+      "last_login": "2026-12-26 02:59:36",
+      "coins": 0,
+      "bonus_followers": 0,
+      "avatar": null,
+      "bio": "",
       "whatsapp": null
     }
   ],
@@ -53,6 +68,14 @@
       "count": 1,
       "first_at": "2026-12-26 00:49:39",
       "last_at": "2026-12-26 00:49:39"
+    },
+    {
+      "user_id": 2,
+      "episode_id": 1,
+      "anime_id": 2,
+      "count": 1,
+      "first_at": "2026-12-26 02:59:45",
+      "last_at": "2026-12-26 02:59:45"
     }
   ],
   "posts": [
