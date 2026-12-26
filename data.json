@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T00:35:15.867Z",
+  "date": "2026-12-26T00:40:47.794Z",
   "version": 3,
   "users": [
     {
@@ -18,7 +18,18 @@
       "whatsapp": null
     }
   ],
-  "animes": [],
+  "animes": [
+    {
+      "id": 1,
+      "title": "Mrs Black 🇭🇹",
+      "synopsis": "🤭Haitian Info",
+      "genres": "",
+      "year": null,
+      "status": "Terminé",
+      "cover": "/media/1be74fd9cda72984.jpg",
+      "created_at": "2026-12-26 00:40:37"
+    }
+  ],
   "episodes": [],
   "anime_media": [],
   "comments": [],
