@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T16:03:03.452Z",
+  "date": "2026-12-26T16:03:45.873Z",
   "version": 3,
   "users": [
     {
@@ -190,6 +190,16 @@
       "download_url": null,
       "file": "45e55313da548c67.mp4",
       "created_at": "2026-12-26 15:52:39"
+    },
+    {
+      "id": 3,
+      "anime_id": 4,
+      "number": 1,
+      "title": "Video",
+      "video": "",
+      "download_url": null,
+      "file": "7530a09baec07b18.mp4",
+      "created_at": "2026-12-26 16:03:35"
     }
   ],
   "anime_media": [
@@ -224,6 +234,38 @@
       "url": null,
       "file": "6cf7ec40c22150dd.jpg",
       "created_at": "2026-12-26 15:52:39"
+    },
+    {
+      "id": 5,
+      "anime_id": 4,
+      "episode_id": 3,
+      "url": null,
+      "file": "88ba240fceb0e7eb.jpg",
+      "created_at": "2026-12-26 16:03:35"
+    },
+    {
+      "id": 6,
+      "anime_id": 4,
+      "episode_id": 3,
+      "url": null,
+      "file": "9848da8c5bc29afc.jpg",
+      "created_at": "2026-12-26 16:03:35"
+    },
+    {
+      "id": 7,
+      "anime_id": 4,
+      "episode_id": 3,
+      "url": null,
+      "file": "e037feb0ad569286.jpg",
+      "created_at": "2026-12-26 16:03:35"
+    },
+    {
+      "id": 8,
+      "anime_id": 4,
+      "episode_id": 3,
+      "url": null,
+      "file": "83def45916ada090.jpg",
+      "created_at": "2026-12-26 16:03:35"
     }
   ],
   "comments": [],
