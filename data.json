@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27T09:43:52.677Z",
+  "date": "2026-12-27T09:51:51.882Z",
   "version": 3,
   "users": [
     {
@@ -191,6 +191,21 @@
       "banned": 0,
       "created_at": "2026-12-27 09:43:42",
       "last_login": "2026-12-27 09:43:42",
+      "coins": 0,
+      "bonus_followers": 0,
+      "avatar": null,
+      "bio": "",
+      "whatsapp": null
+    },
+    {
+      "id": 14,
+      "username": "kou",
+      "email": null,
+      "password": "$2a$10$Be244JGDEhKiR//H2vCq/evGgwlewHjaUjDWk91L8ioNWH6mfC9rC",
+      "role": "user",
+      "banned": 0,
+      "created_at": "2026-12-27 09:51:41",
+      "last_login": "2026-12-27 09:51:41",
       "coins": 0,
       "bonus_followers": 0,
       "avatar": null,
