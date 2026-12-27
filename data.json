@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27T06:31:51.252Z",
+  "date": "2026-12-27T08:15:28.769Z",
   "version": 3,
   "users": [
     {
@@ -161,6 +161,21 @@
       "banned": 0,
       "created_at": "2026-12-27 02:11:53",
       "last_login": "2026-12-27 02:11:53",
+      "coins": 0,
+      "bonus_followers": 0,
+      "avatar": null,
+      "bio": "",
+      "whatsapp": null
+    },
+    {
+      "id": 12,
+      "username": "Rayan",
+      "email": null,
+      "password": "$2a$10$mQ783mN7IL2ti06Y9w1JT.SEGyPXsQWc2m/iqJjJoSo0mEtQbI7z2",
+      "role": "user",
+      "banned": 0,
+      "created_at": "2026-12-27 08:15:18",
+      "last_login": "2026-12-27 08:15:18",
       "coins": 0,
       "bonus_followers": 0,
       "avatar": null,
