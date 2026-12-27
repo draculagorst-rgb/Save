@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27T09:51:51.882Z",
+  "date": "2026-12-27T11:54:58.272Z",
   "version": 3,
   "users": [
     {
@@ -206,6 +206,21 @@
       "banned": 0,
       "created_at": "2026-12-27 09:51:41",
       "last_login": "2026-12-27 09:51:41",
+      "coins": 0,
+      "bonus_followers": 0,
+      "avatar": null,
+      "bio": "",
+      "whatsapp": null
+    },
+    {
+      "id": 15,
+      "username": "saïd",
+      "email": null,
+      "password": "$2a$10$HISTsLhlzH2.TObDogidMuoBeyKRS7GSFRxfgwUnuZC0V9Aq8kOWe",
+      "role": "user",
+      "banned": 0,
+      "created_at": "2026-12-27 11:54:48",
+      "last_login": "2026-12-27 11:54:48",
       "coins": 0,
       "bonus_followers": 0,
       "avatar": null,
@@ -423,6 +438,14 @@
       "count": 1,
       "first_at": "2026-12-27 08:21:46",
       "last_at": "2026-12-27 08:21:46"
+    },
+    {
+      "user_id": 14,
+      "episode_id": 2,
+      "anime_id": 3,
+      "count": 1,
+      "first_at": "2026-12-27 09:52:13",
+      "last_at": "2026-12-27 09:52:13"
     }
   ],
   "posts": [
