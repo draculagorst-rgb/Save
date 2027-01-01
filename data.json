@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01T04:50:59.495Z",
+  "date": "2027-01-01T07:00:34.007Z",
   "version": 3,
   "users": [
     {
@@ -221,6 +221,21 @@
       "banned": 0,
       "created_at": "2026-12-27 11:54:48",
       "last_login": "2026-12-27 11:54:48",
+      "coins": 0,
+      "bonus_followers": 0,
+      "avatar": null,
+      "bio": "",
+      "whatsapp": null
+    },
+    {
+      "id": 16,
+      "username": "malick",
+      "email": null,
+      "password": "$2a$10$WbaAlGtwv0D12vgHw62VLO6kYhavt3hL5lOwY90uaoWKxY2UV//me",
+      "role": "user",
+      "banned": 0,
+      "created_at": "2027-01-01 07:00:24",
+      "last_login": "2027-01-01 07:00:24",
       "coins": 0,
       "bonus_followers": 0,
       "avatar": null,
