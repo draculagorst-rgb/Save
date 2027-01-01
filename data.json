@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01T18:49:59.236Z",
+  "date": "2027-01-01T22:04:05.745Z",
   "version": 3,
   "users": [
     {
@@ -236,6 +236,21 @@
       "banned": 0,
       "created_at": "2027-01-01 07:00:24",
       "last_login": "2027-01-01 07:00:24",
+      "coins": 0,
+      "bonus_followers": 0,
+      "avatar": null,
+      "bio": "",
+      "whatsapp": null
+    },
+    {
+      "id": 17,
+      "username": "Obed123",
+      "email": null,
+      "password": "$2a$10$sfU8Z4C5pRH2X.r3DAjuNeV8Jo61.U/4Cy5eyR.HdbtfxjP.ihzh2",
+      "role": "user",
+      "banned": 0,
+      "created_at": "2027-01-01 22:03:55",
+      "last_login": "2027-01-01 22:03:55",
       "coins": 0,
       "bonus_followers": 0,
       "avatar": null,
